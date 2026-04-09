@@ -1,26 +1,42 @@
-# 🍽️ Restaurant Tip Prediction Analysis
+# 🍽️ Tips Dataset - Regression Analysis
+
 ## 📊 Project Overview
+Predicting restaurant tip amounts using machine learning regression models on the Seaborn Tips dataset.
 
-This project analyzes restaurant tipping patterns using the Seaborn Tips dataset. Compare multiple regression models to predict tip amounts based on dining features.
+## 📈 Model Performance
 
-### Key Findings
-- **Total bill** is the strongest predictor of tip amount
-- Optimized Decision Tree achieves **0.781 MSE**
-- Party size shows moderate predictive power
+| Model | MSE |
+|-------|-----|
+| Linear Regression | 1.036 |
+| Decision Tree (Optimized) | 0.781 |
 
-## 📈 Models Compared
+## 🔍 Key Findings
 
-| Model | MSE | Notes |
-|-------|-----|-------|
-| Linear Regression | 1.036 | Baseline model |
-| Decision Tree (raw) | 0.0 | Overfitted |
-| Decision Tree (optimized) | 0.781 | Best performer |
+1. **Total bill** is the strongest predictor of tip amount
+2. **Party size** has moderate predictive power  
+3. **Gender and smoking status** show minimal impact
 
-## 🛠️ Technologies
+## 💡 Business Recommendations
 
-- Python 3.8+
-- Pandas, NumPy
-- Scikit-learn
-- Matplotlib
+- Train staff to handle larger parties
+- Focus on total bill amount for tip predictions
 
-## 📁 Repository Structure
+## 🛠️ Technologies Used
+
+- Python, Pandas, NumPy
+- Scikit-learn (LinearRegression, DecisionTreeRegressor)
+- Matplotlib, Seaborn
+
+## 🚀 Run This Project
+
+```bash
+pip install pandas numpy matplotlib seaborn scikit-learn
+jupyter notebook SalesPredictionModel.ipynb
+```
+## 📁 Files
+SalesPredictionModel.ipynb - Main analysis notebook
+
+reports/ - Generated visualizations
+
+## 🤝 Connect
+GitHub: eranganana | linkedin: achini-eranga-nanayakkara
